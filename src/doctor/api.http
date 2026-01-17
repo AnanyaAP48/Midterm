@@ -1,0 +1,34 @@
+### Doctor API - CRUD Operations
+
+### 1. GET - ดึงข้อมูลแพทย์ทั้งหมด
+GET http://localhost:5000/api/doctors
+
+### 2. GET - ดึงข้อมูลแพทย์ตามไอดี
+GET http://localhost:5000/api/doctors/1
+
+### 3. POST - สร้างแพทย์ใหม่
+POST http://localhost:5000/api/doctors
+Content-Type: application/json
+
+{
+  "name": "ดร.วิษณุ สินธุ์",
+  "specialty": "ทันตกรรม",
+  "phone": "081-456-7890",
+  "email": "vishnu@hospital.com",
+  "hireDate": "2021-03-10"
+}
+
+### 4. PUT - อัปเดตข้อมูลแพทย์
+PUT http://localhost:5000/api/doctors/1
+Content-Type: application/json
+
+{
+  "name": "ดร.สมชาย ศิริชัย",
+  "specialty": "เวชศาสตร์ฉุกเฉิน",
+  "phone": "081-234-5678",
+  "email": "somchai.new@hospital.com",
+  "hireDate": "2020-01-15"
+}
+
+### 5. DELETE - ลบข้อมูลแพทย์
+DELETE http://localhost:5000/api/doctors/2
